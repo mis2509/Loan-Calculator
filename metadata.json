@@ -1,0 +1,6 @@
+{
+  "name": "Loan & EB Calculator",
+  "description": "Interactive EMI calculator for Gold, Housing, Vehicle, and Personal loans alongside a Tamil Nadu EB slab tariff estimator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
